@@ -1,6 +1,8 @@
 # Eden's Gambit
 A simple dice game by ivon;3
 
+> Heaven is just one bet away ~Ivon;3
+
 ## Background 
 Roads to Eden  by Ivon;3
 I've seen a lot of sin
